@@ -7,6 +7,8 @@ and plotting libraries.
   Can also be used to read/write NetCDF files.
   - [sdf-xarray](https://github.com/PlasmaFAIR/sdf-xarray): An xarray plugin that allows you
     to read Epoch SDF files without using `sdf-helper`.
+- [epydeck](https://github.com/PlasmaFAIR/epydeck): A package used to read and edit Epoch deck files
+- [epyscan](https://github.com/PlasmaFAIR/epyscan): A package used to randomly sample a given set of parameters over a given range and create deck files and folders for each simulation
 
 ## Bayesian Methods
 
