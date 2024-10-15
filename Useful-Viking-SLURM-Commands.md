@@ -16,6 +16,11 @@ Review completed jobs:
 sacct -j JOB_ID
 ```
 
+Review completed jobs that failed: 
+```bash
+sacct -j 12212109 --format=jobid,state --state=FAILED,CANCELLED,TIMEOUT --noheader | grep -v '+'
+```
+
 Delete running jobs:
 
 ```bash
