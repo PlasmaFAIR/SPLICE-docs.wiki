@@ -53,7 +53,7 @@ echo Running job on host:
 echo -e '\t'`hostname` at `date`'\n'
 
 # Script initialisation
-mpiexec -n ${SLURM_NTASKS} ~/scratch/epoch/epoch2d/bin/epoch2d <<< ~/scratch/epoch/epoch2d/test1
+srun ~/scratch/epoch/epoch2d/bin/epoch2d <<< ~/scratch/epoch/epoch2d/test1
 
 # Job completed
 echo '\n'Job completed at `date`
